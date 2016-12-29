@@ -24,3 +24,8 @@ Ruby-termios is not loaded
 Might me an old Metasploit installation using an old version of ruby
 * Manual installation of Metasploit without using binary packages
 
+```
+TTY is not responing correct. Example:
+Abort session 10? [y/N]  ^M
+```
+* Sending [CRTL-z] for suspending process and `fg` for resuming sometime helps.
