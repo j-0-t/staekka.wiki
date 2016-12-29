@@ -26,6 +26,12 @@ Might me an old Metasploit installation using an old version of ruby
 
 ```
 TTY is not responing correct. Example:
-Abort session 10? [y/N]  ^M
+msf post(senddata) > sessions -i 12
+[*] Starting interaction with 12...
+handle_crtl_c() 1
+handle_crtl_c() 1
+end this shell with "#__stop__"
+__interactive__rescue
+Background session 12? [y/N]  ^M^M^M^M^M^Z
 ```
-* Sending [CRTL-z] for suspending process and `fg` for resuming sometime helps.
+* Sending [CRTL-z] for suspending process and `fg` for resuming sometime helps. This happens sometimes if a shell/session is not responding anymore.
